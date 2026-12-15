@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Hemeroteca de entrenos</title>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f0e9;--card:#fffaf4;--line:#ece2d8;--ink:#24190f;--muted:#766e68;--accent:#c94f08;--on:#fff;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#13100e;--card:#1e1814;--line:#382d26;--ink:#f7efe8;--muted:#bcaea2;--accent:#ff9a4d;--on:#1f1206;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;align-content:center;background:var(--bg);color:var(--ink);font:500 1rem/1.5 Manrope,system-ui,sans-serif}
+main{width:100%;max-width:460px;margin:0 auto;padding:32px 16px;display:grid;gap:20px}
+h1{margin:0;font-weight:800;font-size:clamp(2.4rem,11vw,3.3rem);line-height:1;letter-spacing:-.035em}
+h1 em{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:1.08em;letter-spacing:-.01em;color:var(--accent)}
+p{margin:0}
+.btn{display:block;text-align:center;padding:17px;border-radius:14px;background:var(--accent);color:var(--on);font-weight:800;font-size:1.05rem;text-decoration:none}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+small{color:var(--muted);font-size:.85rem;text-align:center}
+ol{margin:0;padding:18px 18px 18px 40px;background:var(--card);border:1px solid var(--line);border-radius:18px;display:grid;gap:10px}
+li::marker{color:var(--accent);font-weight:800}
+</style>
+</head>
+<body>
+<main>
+  <h1>Hoy se <em>entrena</em></h1>
+  <p>Hemeroteca: fuerza, superseries y WODs en tu móvil Android.</p>
+  <a class="btn" href="Hemeroteca.apk" download>Descargar la app</a>
+  <small>Versión 1.0.14 · 46 MB</small>
+  <ol>
+    <li>Descarga la app y abre el archivo.</li>
+    <li>Si Android lo pide, permite «Instalar apps desconocidas». Avisa porque la app no viene de Play Store.</li>
+    <li>Ábrela y escribe tu código personal.</li>
+  </ol>
+  <p>Si ya la tienes, instálala encima: no pierdes tus RM ni tu historial.</p>
+</main>
+</body>
+</html>
